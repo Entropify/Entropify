@@ -1,6 +1,6 @@
 ## Hello there! (General Kenobi, you are a bold one)👋
 
-▬▬ι $\color{blue}{\text{═════════════∘}}$ ~zzzhhwooom
+▬▬ι $\color{blue}{\text{═══════════════∘}}$ ~zzzhhwooom
 
 - I’m currently working on VLSI and embedded projects I find interesting that also help me learn new skills
 - I’m currently learning Python, C, Verilog, Java, SystemVerilog and also plan to learn UVM in the future
