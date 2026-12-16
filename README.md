@@ -11,4 +11,9 @@
   <img height="200" align="middle" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Entropify&layout=compact&langs_count=8&theme=dark_github&hide=emacs%20lisp,lua,HTML,CSS" />
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Entropify/Entropify/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Entropify/Entropify/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Entropify/Entropify/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
